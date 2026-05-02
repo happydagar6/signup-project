@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Secure and responsive signup form for new users.">
+    <title>Signup | Create an Account</title>
+    <!-- Placeholder for favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <!-- Introductory information could go here -->
+    </header>
+
+    <main>
+        <div class="signup-container">
+            <h1>Signup</h1>
+            
+            <form id="signup-form" novalidate>
+                
+                <div class="input-group">
+                    <input type="text" id="fullname" placeholder="Full Name" aria-label="Full Name" required>
+                    <small class="error-message">Name is required.</small>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="Email" aria-label="Email" required>
+                    <small class="error-message">Please enter a valid email address.</small>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" id="password" placeholder="Password" aria-label="Password" required>
+                    <small class="error-message">Password must be at least 8 characters long.</small>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" id="confirm-password" placeholder="Confirm Password" aria-label="Confirm Password" required>
+                    <small class="error-message">Passwords do not match.</small>
+                </div>
+
+                <div class="input-group">
+                    <input type="text" id="dob" placeholder="MM/DD/YYYY" aria-label="Date of Birth" pattern="\d{2}/\d{2}/\d{4}" required>
+                    <small class="error-message">Please enter a valid date (MM/DD/YYYY).</small>
+                </div>
+
+                <div class="radio-group">
+                    <label class="radio-label">
+                        <input type="radio" name="role" value="Student" required> 
+                        <span class="custom-radio"></span> Student
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="role" value="Employee" required> 
+                        <span class="custom-radio"></span> Employee
+                    </label>
+                </div>
+                <small class="error-message role-error">Please select a role.</small>
+
+                <div class="checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="terms" required> 
+                        <span class="custom-checkbox"></span> I agree to all the Terms and conditions
+                    </label>
+                </div>
+                <small class="error-message terms-error">You must agree to the terms.</small>
+
+                <!-- Feedback Display -->
+                <div id="form-feedback" class="feedback-message"></div>
+
+                <button type="submit" id="submit-btn">Signup</button>
+                
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <!-- Additional links or copyright info could go here -->
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
